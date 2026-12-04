@@ -3,7 +3,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased](https://github.com/Kampfkarren/selene/compare/0.33.0...HEAD)
 ### Added
-- Updated internal parser, adding support for Luau exported values: `export local`, `export const`, and `export function`.
+- Updated internal parser, adding support for Luau exported values: `export local`, `export const`, and `export function` ([Export by Value RFC](https://rfcs.luau.org/export-keyword.html)).
 - `unused_variable` no longer reports exported values, as they are used by whoever requires the module.
 - `high_cyclomatic_complexity` and `mismatched_arg_count` now check `export function` declarations.
 
