@@ -16,3 +16,8 @@ toml = "0.7.2"
 
 # Do not update this without confirming profiling uses the same version of tracy-client as selene
 profiling = "1.0.7"
+
+# TEMP: point full_moon at the fork until Luau export values are released.
+# Replace with a version bump of `full_moon` above once released.
+[patch.crates-io]
+full_moon = { git = "https://github.com/tommyscholly/full-moon", branch = "luau-export-values" }
