@@ -1,0 +1,42 @@
+error[unused_variable]: unusedParameter is defined, but never used
+   ┌─ exports.lua:10:49
+   │
+10 │ export function exportedFunction(usedParameter, unusedParameter)
+   │                                                 ^^^^^^^^^^^^^^^
+
+error[unused_variable]: unusedInsideExport is assigned a value, but never used
+   ┌─ exports.lua:11:8
+   │
+11 │     local unusedInsideExport = 1
+   │           ^^^^^^^^^^^^^^^^^^
+
+error[unused_variable]: alsoUnusedInsideExport is assigned a value, but never used
+   ┌─ exports.lua:17:8
+   │
+17 │     local alsoUnusedInsideExport = 1
+   │           ^^^^^^^^^^^^^^^^^^^^^^
+
+error[unused_variable]: unusedLocal is assigned a value, but never used
+   ┌─ exports.lua:21:7
+   │
+21 │ local unusedLocal = 1
+   │       ^^^^^^^^^^^
+
+error[unused_variable]: unusedConst is assigned a value, but never used
+   ┌─ exports.lua:22:7
+   │
+22 │ const unusedConst = 1
+   │       ^^^^^^^^^^^
+
+error[unused_variable]: unusedLocalFunction is defined, but never used
+   ┌─ exports.lua:23:16
+   │
+23 │ local function unusedLocalFunction() end
+   │                ^^^^^^^^^^^^^^^^^^^
+
+error[unused_variable]: unusedConstFunction is defined, but never used
+   ┌─ exports.lua:24:16
+   │
+24 │ const function unusedConstFunction() end
+   │                ^^^^^^^^^^^^^^^^^^^
+

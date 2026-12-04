@@ -1,0 +1,33 @@
+-- Exported locals are used by whoever requires the module
+export local exportedLocal = 1
+export local exportedA, exportedB = 1, 2
+
+-- Exported consts are used by whoever requires the module
+export const exportedConst = 1
+export const exportedConstTable = {}
+
+-- Exported functions are used by whoever requires the module
+export function exportedFunction(usedParameter, unusedParameter)
+	local unusedInsideExport = 1
+	print(usedParameter)
+end
+
+@native
+export function exportedNativeFunction()
+	local alsoUnusedInsideExport = 1
+end
+
+-- Non-exported versions are still reported
+local unusedLocal = 1
+const unusedConst = 1
+local function unusedLocalFunction() end
+const function unusedConstFunction() end
+
+-- Exported values referencing locals count as using them
+local helper = 1
+export local usesHelper = helper
+
+-- Exported values can still be referenced in the module
+export function recursive(n)
+	return recursive(n - 1) + exportedLocal
+end
